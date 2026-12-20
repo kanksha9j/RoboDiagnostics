@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# C++
+build/
+*.o
+*.so
+
+# ROS
+devel/
+install/
+log/
+*.bag
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
